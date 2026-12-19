@@ -1,6 +1,19 @@
 {
   "wpisy": [
     {
+      "id": "spotkanie-noworoczne-2027",
+      "data": "2026-12-19",
+      "tytul": "Zaproszenie na spotkanie noworoczno-wigilijne — 8 stycznia 2027",
+      "zajawka": "Zapraszamy członków i sympatyków klubu w piątek 8 stycznia 2027 r. o godz. 18:00 do Świebodzińskiego Domu Kultury.",
+      "tresc": [
+        "Koleżanki i Koledzy, sympatycy klubu SP3PLD!","Zapraszamy na spotkanie noworoczno-wigilijne **w piątek 8 stycznia 2027 r. o godz. 18:00** w siedzibie klubu w Świebodzińskim Domu Kultury.",
+        "Będzie okazja, żeby złożyć sobie życzenia, podsumować miniony rok w eterze i porozmawiać o planach na 2027.",
+        "Wszystkim krótkofalowcom i ich bliskim życzymy spokojnych, zdrowych Świąt Bożego Narodzenia, a w Nowym Roku dobrej propagacji i wielu DX-ów. Do zobaczenia w klubie!"
+      ],
+      "autor": "Vy 73, członkowie klubu SP3PLD",
+      "zdjecie": { "plik": "2027-spotkanie-noworoczne/1.svg", "opis": "Zaproszenie: spotkanie noworoczno-wigilijne klubu SP3PLD, piątek 8 stycznia 2027, godz. 18:00, Świebodziński Dom Kultury. Na antenie dipolowej wiszą dwie złote bombki i zielona bombka-globus ze znakiem SP3PLD, od której rozchodzą się fale radiowe" }
+    },
+    {
       "id": "prace-antenowe-2026",
       "data": "2026-10-01",
       "tytul": "Ostatnie prace antenowe w tym roku?",
